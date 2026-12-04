@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="p5title">
+  <title id="p5title">骑楼漫游 ARCADE WALK — 西关城市漫游数字导览</title>
+  <rect width="800" height="600" fill="#0B2E6F"/>
+
+  <text x="36" y="34" fill="#F1EFE6" font-family="Courier New, monospace" font-size="12" letter-spacing="2">05 / 骑楼漫游 — 西关城市漫游数字导览</text>
+  <text x="764" y="34" text-anchor="end" fill="#F1EFE6" font-family="Courier New, monospace" font-size="11" letter-spacing="2">DIGITAL / 2024</text>
+  <line x1="36" y1="50" x2="764" y2="50" stroke="#F1EFE6" stroke-width="2"/>
+
+  <g fill="none" stroke="#F1EFE6" stroke-width="4">
+    <path d="M420 260 L420 180 A75 75 0 0 1 570 180 L570 260 Z"/>
+    <path d="M590 260 L590 180 A75 75 0 0 1 740 180 L740 260 Z"/>
+    <path d="M420 460 L420 380 A75 75 0 0 1 570 380 L570 460 Z"/>
+    <path d="M590 460 L590 380 A75 75 0 0 1 740 380 L740 460 Z"/>
+  </g>
+  <g fill="none" stroke="#F1EFE6" stroke-width="1.5" opacity=".45">
+    <path d="M434 260 L434 184 A61 61 0 0 1 556 184 L556 260"/>
+    <path d="M604 260 L604 184 A61 61 0 0 1 726 184 L726 260"/>
+    <path d="M434 460 L434 384 A61 61 0 0 1 556 384 L556 460"/>
+    <path d="M604 460 L604 384 A61 61 0 0 1 726 384 L726 460"/>
+  </g>
+
+  <path d="M590 260 L590 180 A75 75 0 0 1 740 180 L740 260 Z" fill="#FF4D00"/>
+  <path d="M420 460 L420 380 A75 75 0 0 1 570 380 L570 460 Z" fill="#D9FF00"/>
+  <text x="665" y="248" text-anchor="middle" fill="#111110" font-family="Arial Black, Arial, sans-serif" font-size="54" font-weight="900">02</text>
+  <text x="495" y="448" text-anchor="middle" fill="#111110" font-family="Arial Black, Arial, sans-serif" font-size="54" font-weight="900">03</text>
+
+  <g stroke="#111110" stroke-width="3" opacity=".8">
+    <line x1="610" y1="210" x2="610" y2="260"/>
+    <line x1="720" y1="210" x2="720" y2="260"/>
+    <line x1="640" y1="260" x2="640" y2="230"/>
+    <line x1="690" y1="260" x2="690" y2="230"/>
+  </g>
+
+  <path d="M380 512 C452 500 456 448 512 430 S618 410 638 356 S662 268 704 238 S736 190 716 152" fill="none" stroke="#D9FF00" stroke-width="3" stroke-dasharray="9 7"/>
+  <g fill="#D9FF00">
+    <circle cx="380" cy="512" r="7"/>
+    <circle cx="512" cy="430" r="7"/>
+    <circle cx="638" cy="356" r="7"/>
+    <circle cx="716" cy="152" r="7"/>
+  </g>
+  <g fill="#111110" font-family="Courier New, monospace" font-size="9" font-weight="bold">
+    <text x="386" y="530">01</text>
+    <text x="520" y="446">02</text>
+    <text x="646" y="372">03</text>
+    <text x="700" y="140">04</text>
+  </g>
+
+  <text x="40" y="238" fill="#F1EFE6" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="146" font-weight="900" letter-spacing="-6">骑楼</text>
+  <text x="38" y="300" fill="#D9FF00" font-family="Arial Black, Arial, sans-serif" font-size="52" font-weight="900" letter-spacing="-1">ARCADE</text>
+  <text x="38" y="352" fill="none" stroke="#F1EFE6" stroke-width="1.8" font-family="Arial Black, Arial, sans-serif" font-size="52" font-weight="900" letter-spacing="1">WALK</text>
+  <text x="40" y="396" fill="#F1EFE6" font-family="Courier New, monospace" font-size="11" letter-spacing="1" opacity=".8">西关漫游 / 四条路线 / 十二个故事</text>
+  <text x="40" y="416" fill="#F1EFE6" font-family="Courier New, monospace" font-size="11" letter-spacing="1" opacity=".8">扫描、行走、收听。</text>
+
+  <g transform="rotate(-90 70 520)">
+    <text x="70" y="520" fill="#D9FF00" font-family="Courier New, monospace" font-size="9" letter-spacing="3">SCAN / WALK / LISTEN — XI GUAN</text>
+  </g>
+
+  <rect x="0" y="540" width="800" height="60" fill="#F1EFE6"/>
+  <text x="36" y="576" fill="#0B2E6F" font-family="Courier New, monospace" font-size="13" font-weight="bold" letter-spacing="2">DIGITAL GUIDE / MAP / WAYFINDING — 西关漫游</text>
+  <g fill="#0B2E6F">
+    <rect x="622" y="558" width="3" height="24"/>
+    <rect x="630" y="558" width="9" height="24"/>
+    <rect x="644" y="558" width="3" height="24"/>
+    <rect x="652" y="558" width="15" height="24"/>
+    <rect x="672" y="558" width="3" height="24"/>
+    <rect x="680" y="558" width="7" height="24"/>
+    <rect x="692" y="558" width="3" height="24"/>
+    <rect x="700" y="558" width="13" height="24"/>
+    <rect x="718" y="558" width="3" height="24"/>
+    <rect x="726" y="558" width="8" height="24"/>
+    <rect x="739" y="558" width="3" height="24"/>
+    <rect x="747" y="558" width="16" height="24"/>
+  </g>
+</svg>

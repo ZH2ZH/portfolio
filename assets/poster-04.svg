@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="p4title">
+  <title id="p4title">醒狮 AWAKEN THE LION — 数字体验与动态图形</title>
+  <rect width="800" height="600" fill="#D72600"/>
+
+  <text x="36" y="34" fill="#F1EFE6" font-family="Courier New, monospace" font-size="12" letter-spacing="2">04 / 醒狮 AWAKEN — 数字体验 / 动态图形</text>
+  <text x="764" y="34" text-anchor="end" fill="#F1EFE6" font-family="Courier New, monospace" font-size="11" letter-spacing="2">DIGITAL / 2024</text>
+  <line x1="36" y1="50" x2="764" y2="50" stroke="#F1EFE6" stroke-width="2"/>
+
+  <text x="34" y="336" fill="#F1EFE6" opacity=".1" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="300" font-weight="900">醒</text>
+
+  <g>
+    <rect x="578" y="118" width="24" height="54" fill="#D9FF00" transform="rotate(0 590 300)"/>
+    <rect x="578" y="118" width="24" height="54" fill="#F1EFE6" transform="rotate(30 590 300)"/>
+    <rect x="578" y="118" width="24" height="54" fill="#111110" transform="rotate(60 590 300)"/>
+    <rect x="578" y="118" width="24" height="54" fill="#D9FF00" transform="rotate(90 590 300)"/>
+    <rect x="578" y="118" width="24" height="54" fill="#F1EFE6" transform="rotate(120 590 300)"/>
+    <rect x="578" y="118" width="24" height="54" fill="#111110" transform="rotate(150 590 300)"/>
+    <rect x="578" y="118" width="24" height="54" fill="#D9FF00" transform="rotate(180 590 300)"/>
+    <rect x="578" y="118" width="24" height="54" fill="#F1EFE6" transform="rotate(210 590 300)"/>
+    <rect x="578" y="118" width="24" height="54" fill="#111110" transform="rotate(240 590 300)"/>
+    <rect x="578" y="118" width="24" height="54" fill="#D9FF00" transform="rotate(270 590 300)"/>
+    <rect x="578" y="118" width="24" height="54" fill="#F1EFE6" transform="rotate(300 590 300)"/>
+    <rect x="578" y="118" width="24" height="54" fill="#111110" transform="rotate(330 590 300)"/>
+  </g>
+
+  <circle cx="590" cy="300" r="148" fill="#F1EFE6" stroke="#111110" stroke-width="6"/>
+  <circle cx="590" cy="300" r="126" fill="none" stroke="#111110" stroke-width="2" opacity=".35"/>
+
+  <path d="M508 232 Q548 200 582 236" fill="none" stroke="#111110" stroke-width="16" stroke-linecap="round"/>
+  <path d="M672 232 Q632 200 598 236" fill="none" stroke="#111110" stroke-width="16" stroke-linecap="round"/>
+
+  <circle cx="540" cy="286" r="32" fill="#D9FF00" stroke="#111110" stroke-width="5"/>
+  <circle cx="640" cy="286" r="32" fill="#D9FF00" stroke="#111110" stroke-width="5"/>
+  <circle cx="546" cy="290" r="11" fill="#111110"/>
+  <circle cx="634" cy="290" r="11" fill="#111110"/>
+  <circle cx="550" cy="286" r="3" fill="#F1EFE6"/>
+  <circle cx="638" cy="286" r="3" fill="#F1EFE6"/>
+
+  <path d="M590 300 L566 342 L614 342 Z" fill="#111110"/>
+  <path d="M590 316 L578 340 L602 340 Z" fill="#D9FF00"/>
+
+  <path d="M518 356 Q590 452 662 356 Q590 404 518 356 Z" fill="#111110"/>
+  <g fill="#F1EFE6">
+    <path d="M534 363 L546 392 L558 369 Z"/>
+    <path d="M566 375 L576 406 L588 379 Z"/>
+    <path d="M596 380 L604 410 L616 378 Z"/>
+    <path d="M624 374 L634 402 L644 368 Z"/>
+  </g>
+  <path d="M536 366 Q590 414 644 366" fill="none" stroke="#D72600" stroke-width="5"/>
+
+  <circle cx="590" cy="160" r="17" fill="#D9FF00" stroke="#111110" stroke-width="5"/>
+  <path d="M590 144 L590 118" stroke="#111110" stroke-width="6"/>
+
+  <text x="36" y="208" fill="#F1EFE6" font-family="Arial Black, Arial, sans-serif" font-size="82" font-weight="900" letter-spacing="-2">AWAKEN</text>
+  <text x="38" y="276" fill="none" stroke="#F1EFE6" stroke-width="2" font-family="Arial Black, Arial, sans-serif" font-size="58" font-weight="900" letter-spacing="1">THE LION</text>
+  <text x="38" y="374" fill="#D9FF00" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="68" font-weight="900" letter-spacing="2">醒狮</text>
+  <text x="40" y="414" fill="#F1EFE6" font-family="Courier New, monospace" font-size="11" letter-spacing="1" opacity=".85">数字醒狮 / 实时生成 / 声音交互</text>
+  <text x="40" y="434" fill="#F1EFE6" font-family="Courier New, monospace" font-size="11" letter-spacing="1" opacity=".85">REALTIME MOTION / SOUND / HERITAGE</text>
+
+  <text transform="rotate(90 764 470)" x="764" y="470" fill="#F1EFE6" font-family="Courier New, monospace" font-size="9" letter-spacing="3" opacity=".7">GUANGZHOU CULTURAL HERITAGE LAB — 2024</text>
+
+  <rect x="0" y="540" width="800" height="60" fill="#D9FF00"/>
+  <text x="36" y="576" fill="#111110" font-family="Courier New, monospace" font-size="13" font-weight="bold" letter-spacing="2">INTERACTIVE INSTALLATION / MOTION / SOUND</text>
+  <g fill="#111110">
+    <rect x="622" y="558" width="3" height="24"/>
+    <rect x="630" y="558" width="9" height="24"/>
+    <rect x="644" y="558" width="3" height="24"/>
+    <rect x="652" y="558" width="15" height="24"/>
+    <rect x="672" y="558" width="3" height="24"/>
+    <rect x="680" y="558" width="7" height="24"/>
+    <rect x="692" y="558" width="3" height="24"/>
+    <rect x="700" y="558" width="13" height="24"/>
+    <rect x="718" y="558" width="3" height="24"/>
+    <rect x="726" y="558" width="8" height="24"/>
+    <rect x="739" y="558" width="3" height="24"/>
+    <rect x="747" y="558" width="16" height="24"/>
+  </g>
+</svg>

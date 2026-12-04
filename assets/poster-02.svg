@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="p2title">
+  <title id="p2title">茶记 1987 TEA HOUSE — 茶饮品牌与包装</title>
+  <rect width="800" height="600" fill="#0E3B2E"/>
+  <circle cx="672" cy="104" r="112" fill="#FF4D00"/>
+  <text x="36" y="34" fill="#F1EFE6" font-family="Courier New, monospace" font-size="12" letter-spacing="2">02 / 茶记 1987 — 茶饮品牌与包装</text>
+  <text x="764" y="34" text-anchor="end" fill="#F1EFE6" font-family="Courier New, monospace" font-size="11" letter-spacing="2">IDENTITY / 2025</text>
+  <line x1="36" y1="50" x2="764" y2="50" stroke="#F1EFE6" stroke-width="2"/>
+  <text x="38" y="232" fill="#F1EFE6" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="148" font-weight="900" letter-spacing="-6">茶记</text>
+  <text x="42" y="326" fill="#FF4D00" font-family="Arial Black, Arial, sans-serif" font-size="96" font-weight="900" letter-spacing="-4">1987</text>
+  <text x="44" y="362" fill="#F1EFE6" font-family="Courier New, monospace" font-size="12" letter-spacing="2" opacity=".78">TEA HOUSE / GUANGZHOU</text>
+  <text x="44" y="384" fill="#F1EFE6" font-family="Courier New, monospace" font-size="12" letter-spacing="2" opacity=".78">西关茶香 — 一盅两件</text>
+  <g stroke="#0B0B0B" stroke-width="3">
+    <rect x="430" y="258" width="102" height="230" fill="#F1EFE6"/>
+    <ellipse cx="481" cy="258" rx="51" ry="13" fill="#F1EFE6"/>
+    <rect x="430" y="334" width="102" height="66" fill="#0E3B2E"/>
+    <rect x="550" y="226" width="112" height="262" fill="#FF4D00"/>
+    <ellipse cx="606" cy="226" rx="56" ry="14" fill="#FF4D00"/>
+    <rect x="550" y="312" width="112" height="72" fill="#F1EFE6"/>
+    <rect x="682" y="278" width="92" height="210" fill="#F1EFE6"/>
+    <ellipse cx="728" cy="278" rx="46" ry="12" fill="#F1EFE6"/>
+    <rect x="682" y="350" width="92" height="62" fill="#0E3B2E"/>
+  </g>
+  <text x="481" y="378" text-anchor="middle" fill="#F1EFE6" font-family="Microsoft YaHei, sans-serif" font-size="30" font-weight="900">茶记</text>
+  <text x="606" y="358" text-anchor="middle" fill="#0E3B2E" font-family="Microsoft YaHei, sans-serif" font-size="34" font-weight="900">1987</text>
+  <text x="728" y="390" text-anchor="middle" fill="#F1EFE6" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="900">茶</text>
+  <line x1="400" y1="500" x2="790" y2="500" stroke="#F1EFE6" stroke-width="3"/>
+  <circle cx="330" cy="470" r="52" fill="none" stroke="#FF4D00" stroke-width="4" transform="rotate(-12 330 470)"/>
+  <text x="330" y="486" text-anchor="middle" fill="#FF4D00" font-family="Microsoft YaHei, sans-serif" font-size="38" font-weight="900" transform="rotate(-12 330 470)">茶</text>
+  <rect x="0" y="540" width="800" height="60" fill="#F1EFE6"/>
+  <text x="36" y="576" fill="#0E3B2E" font-family="Courier New, monospace" font-size="13" font-weight="bold" letter-spacing="2">TIN / POUCH / GIFT BOX — 西关茶香</text>
+  <g fill="#0E3B2E">
+    <rect x="628" y="558" width="3" height="24"/>
+    <rect x="636" y="558" width="9" height="24"/>
+    <rect x="650" y="558" width="3" height="24"/>
+    <rect x="658" y="558" width="15" height="24"/>
+    <rect x="678" y="558" width="3" height="24"/>
+    <rect x="686" y="558" width="7" height="24"/>
+    <rect x="698" y="558" width="3" height="24"/>
+    <rect x="706" y="558" width="13" height="24"/>
+    <rect x="724" y="558" width="3" height="24"/>
+    <rect x="732" y="558" width="8" height="24"/>
+  </g>
+</svg>
